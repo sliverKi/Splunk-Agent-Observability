@@ -1,4 +1,8 @@
-# 고객 문의 채팅 앱 + Splunk Agent Observability 평가
+# Splunk Agnet-Observability 
+AI 서비스 품질 평가
+
+
+# 고객 문의 채팅 앱 + LLM 평가
 
 웹사이트 오른쪽 아래에 뜨는 **고객 문의 채팅 위젯**입니다.
 답변은 **Qwen/Qwen4-35B-A3B** 모델이 생성하고, 모든 대화는 Splunk Observability Cloud의
@@ -99,5 +103,5 @@ config.py         .env 설정
 static/           데모 홈페이지 + 채팅 위젯 (widget.js / widget.css)
 tests/            단위·HTTP 테스트
 ```
-# Splunk Agnet-Observability 
+
 
