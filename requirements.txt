@@ -1,0 +1,3 @@
+openai>=1.40
+splunk-ao
+python-dotenv>=1.0

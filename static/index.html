@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>고객지원 데모</title>
+<link rel="stylesheet" href="/widget.css">
+<style>
+  :root { --ink:#1d2433; --muted:#5b6478; --line:#e3e6ee; --bg:#f6f7fb; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:#fff; border-bottom:1px solid var(--line); }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+  nav { display:flex; align-items:center; justify-content:space-between; height:64px; }
+  .logo { font-weight:800; font-size:20px; letter-spacing:-.02em; }
+  nav ul { display:flex; gap:28px; list-style:none; margin:0; padding:0; color:var(--muted); font-size:15px; }
+  .hero { padding:88px 0 64px; }
+  .hero h1 { font-size:40px; line-height:1.25; letter-spacing:-.03em; margin:0 0 16px; }
+  .hero p { font-size:18px; color:var(--muted); max-width:560px; line-height:1.6; margin:0; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; padding-bottom:96px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:24px; }
+  .card h3 { margin:0 0 8px; font-size:17px; }
+  .card p { margin:0; color:var(--muted); line-height:1.6; font-size:14.5px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="logo" id="brand">Company</div>
+      <ul><li>제품</li><li>솔루션</li><li>고객지원</li><li>회사소개</li></ul>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <h1>궁금한 점이 있으신가요?<br>챗봇에게 바로 물어보세요.</h1>
+    <p>오른쪽 아래 채팅 버튼을 누르면 AI 상담 챗봇과 대화할 수 있습니다. 모든 대화는 품질 관리를 위해 Splunk Observability Cloud에서 자동으로 평가됩니다.</p>
+  </section>
+  <section class="cards">
+    <div class="card"><h3>제품 문의</h3><p>기능, 요금제, 도입 절차 등 제품에 관한 질문을 남겨 주세요.</p></div>
+    <div class="card"><h3>기술 지원</h3><p>설치나 설정 중 막히는 부분이 있다면 증상을 알려 주세요.</p></div>
+    <div class="card"><h3>담당자 연결</h3><p>챗봇이 답하기 어려운 내용은 담당자 연결 방법을 안내해 드립니다.</p></div>
+  </section>
+</main>
+<script src="/widget.js"></script>
+</body>
+</html>

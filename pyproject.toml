@@ -1,0 +1,19 @@
+[project]
+name = "qwen-support-chat"
+version = "0.1.0"
+description = "Qwen 고객 문의 채팅 위젯 + Splunk Agent Observability 평가"
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "openai (>=1.40)",
+    "splunk-ao",
+    "python-dotenv (>=1.0)",
+]
+
+[tool.poetry]
+# 라이브러리로 배포하지 않는 앱이므로 패키지 설치 없이 의존성만 관리
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,55 @@
+/* 고객 문의 채팅 위젯 — 다른 웹사이트에도 widget.css + widget.js 만 넣으면 붙일 수 있음 */
+.qc-launcher {
+  position: fixed; right: 24px; bottom: 24px; z-index: 9999;
+  width: 60px; height: 60px; border-radius: 50%; border: none; cursor: pointer;
+  background: #2f5bea; color: #fff; box-shadow: 0 8px 24px rgba(47, 91, 234, .35);
+  display: grid; place-items: center; transition: transform .15s ease;
+}
+.qc-launcher:hover { transform: scale(1.06); }
+.qc-launcher svg { width: 28px; height: 28px; }
+
+.qc-panel {
+  position: fixed; right: 24px; bottom: 96px; z-index: 9999;
+  width: 380px; height: 600px; max-height: calc(100vh - 120px);
+  background: #fff; border-radius: 18px; overflow: hidden;
+  box-shadow: 0 20px 60px rgba(17, 24, 39, .22);
+  display: none; flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+}
+.qc-panel.qc-open { display: flex; }
+@media (max-width: 480px) {
+  .qc-panel { right: 0; bottom: 0; width: 100vw; height: 100vh; max-height: none; border-radius: 0; }
+}
+
+.qc-head { background: #2f5bea; color: #fff; padding: 16px 18px; display: flex; align-items: center; gap: 12px; }
+.qc-avatar { width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,.2); display: grid; place-items: center; font-weight: 700; }
+.qc-title { flex: 1; }
+.qc-title strong { display: block; font-size: 15px; }
+.qc-title span { font-size: 12px; opacity: .85; }
+.qc-icon-btn { background: none; border: none; color: #fff; cursor: pointer; padding: 6px; border-radius: 8px; opacity: .9; }
+.qc-icon-btn:hover { background: rgba(255,255,255,.15); }
+
+.qc-body { flex: 1; overflow-y: auto; padding: 18px 16px; background: #f5f7fb; display: flex; flex-direction: column; gap: 10px; }
+.qc-msg { max-width: 82%; padding: 10px 14px; border-radius: 16px; font-size: 14.5px; line-height: 1.55; white-space: pre-wrap; word-break: break-word; }
+.qc-bot { align-self: flex-start; background: #fff; color: #1d2433; border: 1px solid #e6e9f0; border-bottom-left-radius: 4px; }
+.qc-user { align-self: flex-end; background: #2f5bea; color: #fff; border-bottom-right-radius: 4px; }
+.qc-error { border-color: #f3c2c2; background: #fff6f6; }
+.qc-time { font-size: 11px; color: #8a93a6; margin: -4px 4px 2px; }
+.qc-time.qc-right { align-self: flex-end; }
+
+.qc-typing { align-self: flex-start; background: #fff; border: 1px solid #e6e9f0; border-radius: 16px; padding: 12px 14px; display: flex; gap: 4px; }
+.qc-typing i { width: 6px; height: 6px; border-radius: 50%; background: #9aa3b5; animation: qc-bounce 1.2s infinite; }
+.qc-typing i:nth-child(2) { animation-delay: .15s; }
+.qc-typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes qc-bounce { 0%, 60%, 100% { transform: translateY(0); opacity: .5 } 30% { transform: translateY(-4px); opacity: 1 } }
+
+.qc-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.qc-chip { background: #fff; border: 1px solid #cdd6f6; color: #2f5bea; border-radius: 999px; padding: 6px 12px; font-size: 13px; cursor: pointer; }
+.qc-chip:hover { background: #eef2ff; }
+
+.qc-foot { border-top: 1px solid #e6e9f0; padding: 10px; display: flex; gap: 8px; align-items: flex-end; background: #fff; }
+.qc-input { flex: 1; resize: none; border: 1px solid #d7dce6; border-radius: 12px; padding: 10px 12px; font: inherit; font-size: 14.5px; max-height: 120px; outline: none; }
+.qc-input:focus { border-color: #2f5bea; }
+.qc-send { background: #2f5bea; color: #fff; border: none; border-radius: 12px; width: 44px; height: 42px; cursor: pointer; display: grid; place-items: center; }
+.qc-send:disabled { background: #b9c4ea; cursor: default; }
+.qc-note { font-size: 11px; color: #8a93a6; text-align: center; padding: 0 10px 8px; background: #fff; }
